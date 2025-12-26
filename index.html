@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>MDT Police – Criminal Code</title>
+<style>
+body{
+  margin:0;
+  font-family:varsity_regular, sans-serif;
+  background:
+    linear-gradient(rgba(0,0,0,0.75), rgba(0,0,0,0.75)),
+    url("bg.jpg");
+  background-size:cover;
+  background-position:center;
+  background-attachment:fixed;
+  color:white;
+}
+.container{
+  max-width:420px;
+  margin:auto;
+  padding:15px;
+}
+h1{
+  text-align:center;
+  color:#ff0000;
+  margin-bottom:15px;
+  letter-spacing:1px;
+}
+
+/* ACCORDION */
+.accordion{
+  background:#111;
+  border-radius:12px;
+  margin-bottom:12px;
+  overflow:hidden;
+  border:1px solid #222;
+}
+.accordion-header{
+  padding:14px;
+  font-weight:bold;
+  cursor:pointer;
+  display:flex;
+  justify-content:space-between;
+  background:#0d0d0d;
+  color:#fff;
+}
+.accordion-header:hover{
+  background:#1a1a1a;
+}
+.accordion-body{
+  display:none;
+  padding:10px;
+  background:#111;
+}
+
+/* ITEM PASAL */
+.item{
+  background:#151515;
+  padding:10px;
+  border-radius:10px;
+  margin-bottom:8px;
+  font-size:14px;
+  border:1px solid #222;
+}
+.item input{
+  margin-right:6px;
+  accent-color:#ff0000;
+}
+
+/* PASAL MERAH (PERSIDANGAN) */
+.item.red{
+  color:#ff3333;
+  font-weight:bold;
+  background:#1a0000;
+  border:1px solid #400000;
+}
+
+/* RESET BUTTON */
+.reset{
+  width:100%;
+  padding:12px;
+  background:#ff0000;
+  border:none;
+  border-radius:10px;
+  color:white;
+  font-size:16px;
+  font-weight:bold;
+}
+.reset:hover{
+  background:#cc0000;
+}
+
+/* TOTAL */
+.total{
+  background:#0d0d0d;
+  margin-top:15px;
+  padding:15px;
+  border-radius:12px;
+  text-align:center;
+  border:1px solid #222;
+}
+.total b{
+  color:#ff0000;
+}
+</style>
+</head>
+
+<body>
+<div class="container">
+<h1>Pasal Kepolisian Daylight rp</h1>
+
+<!-- ================= PASAL 1 ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal [1] – lalu lintas <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="1300" data-penjara="0" data-impound="1">A01 – Tidak mempunyai sim</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1500" data-penjara="0" data-impound="2">A02 – Berkendara ugal-ugalan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1250" data-penjara="0" data-impound="1">A03 – Parkir sembarangan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2700" data-penjara="0" data-impound="2">A04 – Kendaraan tanpa Plate</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2000" data-penjara="0" data-impound="1">A05 – kabur dari kecelakaan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3500" data-penjara="5" data-impound="2">A06 – Tabrak lari hingga menimbulkan korban jiwa</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1300" data-penjara="0" data-impound="1">A07 – Melawan arus jalan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="0" data-impound="1">A08 – Mengangkut penumpang lebih dari kapasita</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2700" data-penjara="5" data-impound="1">A09 – Menghindari pemberhentian petugas</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1500" data-penjara="5" data-impound="1">A010 – Memodifikasi Ilegal (Nitro dan knalpot api)</label
+></div>
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="15" data-impound="2">A011 – Balap liar</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1000" data-penjara="0" data-impound="2">A012 – Menerobos barikade police</label></div>
+
+</div>
+</div>
+
+<!-- ================= PASAL B ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal [2] – Pelanggaran umum <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="1500" data-penjara="5" data-impound="0">B01 – Kekerasan Ringan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1000" data-penjara="3" data-impound="0">B02 – Meludah sembarangan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1100" data-penjara="3" data-impound="0">B03 – buang air kecil/besar sembarangan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1500" data-penjara="6" data-impound="0">B04 – Mengganggu/menipu petugas saat bertugas</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1500" data-penjara="5" data-impound="0">B05 – Menyebarkan ujaran buruk individu/kelompok</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2500" data-penjara="10" data-impound="0">B06 – Berkelahi di tempat umum</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1800" data-penjara="8" data-impound="1">B07 – Mengganggu ketertiban umum</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2800" data-penjara="12" data-impound="1">B08 – Pencurian</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2400" data-penjara="13" data-impound="0">B09 – Vandalisme</label></div>
+<div class="item"><label><input type="checkbox" data-denda="1800" data-penjara="7" data-impound="0">B010 – Menggunakan atribut instansi secara ilegal</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2000" data-penjara="10" data-impound="0">B011 – Menyamar sebagai petugas INSTANSI untuk keuntungan pribadi</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2200" data-penjara="8" data-impound="0">B012 – Percobaan suap kepada petugas</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2400" data-penjara="6" data-impound="0">B013 – Memberikan informasi palsu kepada petugas</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2500" data-penjara="10" data-impound="0">B014 – Mempunyai hewan yang dilindungi(hiu dan penyu)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="12" data-impound="0">B015 – Memperjualbelikan hewam yang di lindungi</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2800" data-penjara="13" data-impound="0">B016 – Mengumpulkan massa untuk menciptakan kericuhan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3800" data-penjara="10" data-impound="0">B017 – Ikut dalam kericuhan yang menyebabkan kerugian</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2500" data-penjara="7" data-impound="0">B018 – Menolak membubarkan diri</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2500" data-penjara="12" data-impound="0">B019 – Melakukan penghakiman secara sepihak</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="15" data-impound="0">B01 – Melakukan aktivitas perburuan tanpa licensi senjata</label></div>
+
+</div>
+</div>
+
+<!-- ================= PASAL C ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal [3] – Kejahatan Terhadap Properti <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="3500" data-penjara="10" data-impound="0">C01 – Masuk properti tanpa izin</label></div>
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="11" data-impound="0">C02 – Merusak properti</label></div>
+<div class="item"><label><input type="checkbox" data-denda="4500" data-penjara="13" data-impound="0">C03 – Merusak properti pribadi atau milik pemerintah</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="16" data-impound="0">C04 – Membakar properti</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5500" data-penjara="18" data-impound="0">C05 – Menjadikan properti sebagai tempat distribusi barang ilegal</label></div>
+<div class="item"><label><input type="checkbox" data-denda="6000" data-penjara="20" data-impound="0">C06 – Membobol properti dengan niat mencuri</label></div>
+</div>
+</div>
+
+<!-- ================= PASAL D ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal D – Narkotika <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="13" data-impound="0">D01 – Berada ditempat Narkotika</label></div>
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="20" data-impound="0">D02 – Terlibat dalam pembuatan Narkotika</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="13" data-impound="0">D03 – Menjual atau mendistribusikan Narkotika </label></div>
+<div class="item"><label><input type="checkbox" data-denda="2000" data-penjara="13" data-impound="0">D04-1 – Membawa kanabis(1-10 pcs) </label></div>
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="16" data-impound="0">D04-2 – Membawa kanabis (11-25 pcs)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="6000" data-penjara="18" data-impound="0">D04-3 – Membawa kanabis (>25 pcs)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="2000" data-penjara="13" data-impound="0">D05-1 – Membawa joint (1-10 pcs)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="16" data-impound="0">D05-2 – Membawa joint (11-25 pcs)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="6000" data-penjara="18" data-impound="0">D05-3 – Membawa joint (>25 pcs)</label></div>
+</div>
+</div>
+
+<!-- ================= PASAL E ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal E – Senjata & Barang Terlarang <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="10" data-impound="0">E01 – menyalahgunakan Senjata tajam/tumpul</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="12" data-impound="0">E02-1 – kepemilikan Senjata api ilegal (First)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="6000" data-penjara="15" data-impound="0">E02-2 – kepemilikan Senjata api ilegal (Second)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="9000" data-penjara="18" data-impound="0">E02-3 – kepemilikan senjata api ilegal (Third)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="15" data-impound="0">E03 – kepemilikan kevlar</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="15" data-impound="0">E04 – kepemilikan uranium</label></div>
+<div class="item"><label><input type="checkbox" data-denda="8000" data-penjara="20" data-impound="0">E04 – Menjual/membeli senjata api ilegal</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="15" data-impound="0">E05 – kepemilikan kevlar</label></div>
+<div class="item"><label><input type="checkbox" data-denda="15000" data-penjara="20" data-impound="0">E06 – Penodongan senjata ke suatu individu/kelompok</label></div>
+<div class="item"><label><input type="checkbox" data-denda="15000" data-penjara="20" data-impound="0">E07 – Penembakan Sejata ke suatu individu/kelompok</label></div>
+<div class="item"><label><input type="checkbox" data-denda="9000" data-penjara="18" data-impound="0">E08 – Penyelundupan senjata api</label></div>
+
+</div>
+</div>
+
+<!-- ================= PASAL F ================= -->
+<div class="accordion">
+<div class="accordion-header" onclick="toggle(this)">
+Pasal F – Kejahatan & Terorisme <span>▼</span>
+</div>
+<div class="accordion-body">
+<div class="item"><label><input type="checkbox" data-denda="4000" data-penjara="10" data-impound="2">F01 – Pembegalan</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="17" data-impound="2">F02 – Perampokan warung</label></div>
+<div class="item"><label><input type="checkbox" data-denda="5000" data-penjara="15" data-impound="0">F03 – Pencurian mobip (car stealinv)</label></div>
+<div class="item"><label><input type="checkbox" data-denda="15000" data-penjara="13" data-impound="0">F04 – Penyerangan kepada instansi yang sedang bertugas</label></div>
+<div class="item"><label><input type="checkbox" data-denda="3000" data-penjara="15" data-impound="0">F05 – Melakukan penyanderaan terhadap warga/instansi</label></div>
+<div class="item"><label><input type="checkbox" data-denda="8000" data-penjara="20" data-impound="0">F06 – peperangan bersenjata antar kelompok</label></div>
+<div class="item red">F07 – Terorisme (Persidangan)</div>
+<div class="item red">F08 – Penyanderaan massa (Persidangan)</div>
+</div>
+</div>
+
+<button class="reset" onclick="resetAll()">Reset</button>
+
+<div class="total">
+<b>Total Denda:</b> $<span id="denda">0</span><br>
+<b>Total Penjara:</b> <span id="penjara">0</span> bulan<br>
+<b>Total Impound:</b> <span id="impound">0</span> hari
+</div>
+
+</div>
+
+<script>
+function toggle(e){
+  let body=e.nextElementSibling;
+  body.style.display=body.style.display==="block"?"none":"block";
+}
+document.querySelectorAll("input").forEach(i=>{
+  i.addEventListener("change",calc);
+});
+function calc(){
+  let d=0,p=0,i=0;
+  document.querySelectorAll("input:checked").forEach(c=>{
+    d+=+c.dataset.denda;
+    p+=+c.dataset.penjara;
+    i+=+c.dataset.impound;
+  });
+  denda.innerText=d;
+  penjara.innerText=p;
+  impound.innerText=i;
+}
+function resetAll(){
+  document.querySelectorAll("input").forEach(c=>c.checked=false);
+  calc();
+}
+</script>
+
+</body>
+  </html>
